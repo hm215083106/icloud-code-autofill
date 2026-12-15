@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="iCloud Code AutoFill" width="100%">
+<img src="docs/banner.svg?v=2" alt="iCloud Code AutoFill" width="100%">
 
 **Your iPhone buzzes. A six-box dialog appears. The code gets typed for you.**
 
