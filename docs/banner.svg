@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="iCloud Code AutoFill">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#101a33"/>
+      <stop offset="1" stop-color="#0a1626"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3ea6ff"/>
+      <stop offset="1" stop-color="#7d5cff"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <g opacity="0.10" stroke="#7fb2ff" stroke-width="1">
+    <path d="M0 40H1200M0 80H1200M0 120H1200M0 160H1200M0 200H1200M0 240H1200M0 280H1200"/>
+    <path d="M40 0V320M120 0V320M200 0V320M280 0V320M360 0V320M440 0V320M520 0V320M600 0V320M680 0V320M760 0V320M840 0V320M920 0V320M1000 0V320M1080 0V320M1160 0V320"/>
+  </g>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="104" font-size="26" letter-spacing="6" fill="#6f8bb5">WINDOWS · UI AUTOMATION</text>
+    <text x="60" y="176" font-size="62" font-weight="700" fill="#eaf2ff">iCloud Code <tspan fill="url(#accent)">AutoFill</tspan></text>
+    <text x="64" y="224" font-size="27" fill="#9db4d6">The 6-digit Apple verification code, typed for you — no IME fights, no mis-typed windows.</text>
+  </g>
+
+  <!-- mock code dialog -->
+  <g transform="translate(760,76)">
+    <rect x="0" y="0" width="384" height="168" rx="16" fill="#0f1b2d" stroke="#26456e" stroke-width="2"/>
+    <circle cx="34" cy="34" r="11" fill="url(#accent)" filter="url(#glow)"/>
+    <text x="58" y="41" font-family="'Segoe UI',Arial,sans-serif" font-size="17" fill="#c8d8ef">Verify your Apple Account</text>
+
+    <g font-family="'Cascadia Mono','Consolas',monospace" font-size="30" font-weight="700">
+      <g fill="#0b1220" stroke="#3ea6ff" stroke-width="2">
+        <rect x="28"  y="68" width="44" height="56" rx="9"/>
+        <rect x="84"  y="68" width="44" height="56" rx="9"/>
+        <rect x="140" y="68" width="44" height="56" rx="9"/>
+        <rect x="196" y="68" width="44" height="56" rx="9"/>
+        <rect x="252" y="68" width="44" height="56" rx="9"/>
+        <rect x="308" y="68" width="44" height="56" rx="9"/>
+      </g>
+      <text x="38"  y="106" fill="#eaf2ff">4</text>
+      <text x="94"  y="106" fill="#eaf2ff">9</text>
+      <text x="150" y="106" fill="#eaf2ff">2</text>
+      <text x="206" y="106" fill="#eaf2ff">7</text>
+      <text x="262" y="106" fill="#eaf2ff">0</text>
+      <text x="318" y="106" fill="#eaf2ff">5</text>
+    </g>
+    <text x="28" y="150" font-family="'Segoe UI',Arial,sans-serif" font-size="14" fill="#5f7fa8">read via UI Automation · written only into these six boxes</text>
+  </g>
+
+  <rect x="0" y="316" width="1200" height="4" fill="url(#accent)" opacity="0.85"/>
+</svg>
