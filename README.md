@@ -23,7 +23,7 @@ When you use **iCloud Passwords / Apple Passwords** in a browser on Windows, App
 
 For anyone using a Chinese / Japanese / Korean IME this is worse than it sounds: the boxes are a `PIN`-typed HTML input, the IME swallows the digits, you get full-width characters, and the whole thing has to be retyped.
 
-This project removes that step. It watches for the dialog, reads the code (plus a second later, when the dialog closes), and types it into the six boxes — **with the keyboard layout temporarily switched to `en-US` so the IME cannot interfere** — then puts your layout back.
+This project removes that step. It watches for the dialog, reads the code, and types it into the six boxes — **with the keyboard layout temporarily switched to `en-US` so the IME cannot interfere** — then puts your layout back.
 
 You still click the extension icon yourself. You do not touch the six boxes.
 
